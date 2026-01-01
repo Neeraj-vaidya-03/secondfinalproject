@@ -1,0 +1,319 @@
+Date,Product,Category,Price,Quantity Sold,Total Sales
+2023-08-17,Headphones,Electronics,565.29,5,2826.45
+2023-07-29,Iron,Home Appliances,88.69,14,1241.66
+2023-03-07,Smartphone,Electronics,515.41,17,8761.97
+2023-02-24,Microwave,Home Appliances,440.97,23,10142.31
+2025-05-09,Keyboard,Electronics,1219.6,26,31709.6
+2023-01-14,Monitor,Electronics,746.48,5,3732.4
+2024-03-16,Jeans,Clothing,36.8,4,147.2
+2025-01-05,Sweater,Clothing,77.16,2,154.32
+2025-07-29,Blender,Home Appliances,584.94,13,7604.22
+2023-06-11,Vacuum Cleaner,Home Appliances,504.47,20,10089.4
+2025-01-10,Microwave,Home Appliances,434.56,2,869.12
+2024-04-11,Jeans,Clothing,216.0,28,6048.0
+2023-07-26,Shoes,Clothing,121.55,27,3281.85
+2025-01-17,Earbuds,Electronics,775.01,22,17050.22
+2024-06-30,Blender,Home Appliances,381.11,6,2286.66
+2025-12-29,Microwave,Home Appliances,131.51,13,1709.63
+2024-07-06,Iron,Home Appliances,162.98,11,1792.78
+2023-04-25,Laptop,Electronics,1629.59,13,21184.67
+2024-07-02,Smartwatch,Electronics,1834.96,19,34864.24
+2024-10-06,Keyboard,Electronics,851.7,30,25551.0
+2025-07-28,Headphones,Electronics,365.3,24,8767.2
+2024-06-22,Heater,Home Appliances,279.92,19,5318.48
+2025-03-28,Jacket,Clothing,249.37,5,1246.85
+2025-11-09,Jeans,Clothing,192.61,28,5393.08
+2023-08-13,Tablet,Electronics,1604.95,14,22469.3
+2023-05-11,Pants,Clothing,155.03,15,2325.45
+2025-12-19,Shorts,Clothing,217.28,1,217.28
+2023-08-23,Iron,Home Appliances,460.49,25,11512.25
+2024-11-27,Headphones,Electronics,926.05,15,13890.75
+2023-01-07,Vacuum Cleaner,Home Appliances,584.26,25,14606.5
+2024-01-01,Blender,Home Appliances,527.49,10,5274.9
+2025-11-05,Microwave,Home Appliances,125.59,25,3139.75
+2023-11-27,Iron,Home Appliances,554.36,20,11087.2
+2024-10-25,T-Shirt,Clothing,41.29,12,495.48
+2024-09-21,Laptop,Electronics,557.66,19,10595.54
+2023-06-11,Keyboard,Electronics,1650.44,25,41261.0
+2025-12-26,Tablet,Electronics,1353.53,18,24363.54
+2023-12-05,Shorts,Clothing,220.02,14,3080.28
+2024-03-09,Microwave,Home Appliances,439.25,13,5710.25
+2025-02-03,Shorts,Clothing,121.1,8,968.8
+2024-04-05,Earbuds,Electronics,139.97,18,2519.46
+2024-04-16,Microwave,Home Appliances,44.03,23,1012.69
+2023-05-01,Smartphone,Electronics,1820.3,28,50968.4
+2024-11-07,Mouse,Electronics,552.21,22,12148.62
+2025-09-21,Mouse,Electronics,351.39,30,10541.7
+2025-08-26,Keyboard,Electronics,1634.24,7,11439.68
+2023-07-13,Monitor,Electronics,773.17,14,10824.38
+2025-08-14,Coffee Maker,Home Appliances,417.08,21,8758.68
+2023-07-21,Monitor,Electronics,1483.61,26,38573.86
+2023-08-12,Smartwatch,Electronics,461.4,15,6921.0
+2023-10-15,Dress,Clothing,80.46,8,643.68
+2023-06-04,Shorts,Clothing,38.01,21,798.21
+2023-01-31,Smartwatch,Electronics,415.99,16,6655.84
+2025-09-12,Monitor,Electronics,1814.64,6,10887.84
+2025-02-15,Monitor,Electronics,603.89,26,15701.14
+2025-07-20,Pants,Clothing,178.7,24,4288.8
+2025-09-23,Smartwatch,Electronics,663.74,2,1327.48
+2023-05-05,Air Fryer,Home Appliances,72.01,19,1368.19
+2025-09-03,Iron,Home Appliances,128.16,17,2178.72
+2023-06-14,Smartphone,Electronics,1230.57,22,27072.54
+2024-04-26,Jeans,Clothing,236.28,19,4489.32
+2024-05-19,Heater,Home Appliances,62.26,3,186.78
+2025-05-08,Heater,Home Appliances,356.53,11,3921.83
+2024-06-18,Earbuds,Electronics,553.5,13,7195.5
+2023-09-26,Vacuum Cleaner,Home Appliances,296.05,30,8881.5
+2023-05-29,Keyboard,Electronics,1280.2,19,24323.8
+2023-07-24,Mouse,Electronics,504.99,9,4544.91
+2023-09-29,Jeans,Clothing,221.63,12,2659.56
+2024-08-06,Keyboard,Electronics,1684.12,23,38734.76
+2024-09-11,Iron,Home Appliances,44.38,27,1198.26
+2024-09-05,Blender,Home Appliances,565.8,5,2829.0
+2024-06-25,Smartphone,Electronics,1510.59,5,7552.95
+2024-07-11,Sweater,Clothing,64.5,11,709.5
+2024-02-21,Vacuum Cleaner,Home Appliances,323.03,9,2907.27
+2023-04-15,Monitor,Electronics,1675.76,2,3351.52
+2023-01-08,Dress,Clothing,164.72,9,1482.48
+2023-11-27,Fan,Home Appliances,348.94,14,4885.16
+2023-01-20,Smartphone,Electronics,1895.6,23,43598.8
+2023-11-02,Coffee Maker,Home Appliances,507.37,19,9640.03
+2023-10-31,Dress,Clothing,24.83,12,297.96
+2023-03-23,Jacket,Clothing,175.29,22,3856.38
+2023-07-30,Shorts,Clothing,222.77,14,3118.78
+2023-11-13,Tablet,Electronics,1954.79,26,50824.54
+2023-12-29,T-Shirt,Clothing,57.15,30,1714.5
+2024-11-11,Jacket,Clothing,77.7,26,2020.2
+2023-08-10,T-Shirt,Clothing,216.77,8,1734.16
+2024-02-13,Hoodie,Clothing,86.72,26,2254.72
+2024-04-11,Laptop,Electronics,1354.06,13,17602.78
+2024-11-03,Jeans,Clothing,242.22,9,2179.98
+2024-12-20,Iron,Home Appliances,263.82,27,7123.14
+2024-11-09,Smartphone,Electronics,1766.37,9,15897.33
+2024-01-01,Vacuum Cleaner,Home Appliances,61.42,20,1228.4
+2025-06-08,Hoodie,Clothing,117.55,17,1998.35
+2023-08-25,Sweater,Clothing,59.67,2,119.34
+2025-06-12,Mouse,Electronics,1858.59,18,33454.62
+2024-02-08,Pants,Clothing,31.44,22,691.68
+2024-11-07,Air Fryer,Home Appliances,411.5,4,1646.0
+2024-09-07,Vacuum Cleaner,Home Appliances,413.46,11,4548.06
+2025-04-04,Vacuum Cleaner,Home Appliances,350.47,7,2453.29
+2025-05-11,Kettle,Home Appliances,419.3,29,12159.7
+2023-12-23,Heater,Home Appliances,208.53,18,3753.54
+2023-01-01,Shoes,Clothing,64.39,26,1674.14
+2024-10-21,Shirt,Clothing,118.91,7,832.37
+2025-11-12,Dress,Clothing,169.83,10,1698.3
+2025-11-21,Heater,Home Appliances,227.71,27,6148.17
+2024-04-26,Vacuum Cleaner,Home Appliances,165.8,7,1160.6
+2023-10-29,Laptop,Electronics,565.2,16,9043.2
+2023-05-30,Pants,Clothing,223.24,19,4241.56
+2024-02-03,Kettle,Home Appliances,316.85,8,2534.8
+2023-10-30,Coffee Maker,Home Appliances,539.89,28,15116.92
+2023-08-07,Jacket,Clothing,56.33,23,1295.59
+2025-11-26,T-Shirt,Clothing,145.99,30,4379.7
+2023-09-06,Dress,Clothing,203.33,22,4473.26
+2025-12-23,Heater,Home Appliances,217.69,25,5442.25
+2025-06-25,Iron,Home Appliances,278.97,30,8369.1
+2025-07-02,Keyboard,Electronics,955.13,25,23878.25
+2024-05-21,Vacuum Cleaner,Home Appliances,468.86,17,7970.62
+2025-09-19,Microwave,Home Appliances,193.77,3,581.31
+2024-08-08,Headphones,Electronics,738.11,29,21405.19
+2023-06-15,Tablet,Electronics,539.4,23,12406.2
+2023-11-09,Microwave,Home Appliances,75.97,14,1063.58
+2024-11-08,Fan,Home Appliances,272.83,7,1909.81
+2025-05-10,Sweater,Clothing,237.32,1,237.32
+2025-02-18,T-Shirt,Clothing,236.54,10,2365.4
+2025-03-09,Shorts,Clothing,190.67,18,3432.06
+2024-03-27,Jacket,Clothing,79.14,16,1266.24
+2023-03-01,Hoodie,Clothing,172.19,26,4476.94
+2025-04-08,Toaster,Home Appliances,510.68,30,15320.4
+2023-09-19,Iron,Home Appliances,55.1,13,716.3
+2023-02-25,Monitor,Electronics,357.83,15,5367.45
+2024-01-08,Headphones,Electronics,820.3,7,5742.1
+2025-07-20,Hoodie,Clothing,193.89,13,2520.57
+2024-07-23,Shoes,Clothing,211.2,16,3379.2
+2023-02-09,Iron,Home Appliances,69.17,12,830.04
+2024-04-04,Blender,Home Appliances,477.49,21,10027.29
+2023-03-24,Smartwatch,Electronics,478.79,1,478.79
+2023-11-09,Tablet,Electronics,999.77,4,3999.08
+2024-03-22,Shoes,Clothing,195.22,6,1171.32
+2023-08-23,Headphones,Electronics,305.39,1,305.39
+2024-09-30,Kettle,Home Appliances,262.13,23,6028.99
+2024-02-11,Webcam,Electronics,1412.17,21,29655.57
+2024-05-12,Headphones,Electronics,1715.56,20,34311.2
+2023-09-05,Coffee Maker,Home Appliances,234.43,14,3282.02
+2025-01-28,Mouse,Electronics,1330.33,1,1330.33
+2025-05-10,Jeans,Clothing,116.88,12,1402.56
+2025-07-30,Toaster,Home Appliances,283.87,24,6812.88
+2025-12-04,Vacuum Cleaner,Home Appliances,384.91,30,11547.3
+2025-09-17,Pants,Clothing,209.05,19,3971.95
+2024-07-03,Jacket,Clothing,210.22,3,630.66
+2024-07-25,Jacket,Clothing,191.36,19,3635.84
+2025-02-15,T-Shirt,Clothing,131.16,11,1442.76
+2024-01-08,Jacket,Clothing,98.38,9,885.42
+2024-11-28,Sweater,Clothing,179.78,9,1618.02
+2023-01-21,Microwave,Home Appliances,87.94,24,2110.56
+2025-04-12,Shorts,Clothing,193.17,23,4442.91
+2025-09-02,Fan,Home Appliances,290.98,1,290.98
+2023-07-10,Jacket,Clothing,110.03,8,880.24
+2024-09-19,Heater,Home Appliances,246.65,18,4439.7
+2025-12-23,Pants,Clothing,249.21,18,4485.78
+2024-11-08,Shirt,Clothing,78.67,9,708.03
+2024-04-17,Smartwatch,Electronics,699.54,24,16788.96
+2024-01-15,Smartwatch,Electronics,1503.35,9,13530.15
+2025-12-10,Vacuum Cleaner,Home Appliances,589.09,27,15905.43
+2024-02-02,Jacket,Clothing,99.81,10,998.1
+2023-01-29,Iron,Home Appliances,110.89,2,221.78
+2023-04-22,Vacuum Cleaner,Home Appliances,430.55,5,2152.75
+2025-10-02,Laptop,Electronics,1190.72,16,19051.52
+2025-09-07,Hoodie,Clothing,58.33,2,116.66
+2024-06-01,Jeans,Clothing,208.2,13,2706.6
+2025-10-04,Webcam,Electronics,1295.95,2,2591.9
+2023-11-07,Webcam,Electronics,1903.34,3,5710.02
+2024-05-23,Mouse,Electronics,1552.44,20,31048.8
+2024-04-07,Kettle,Home Appliances,292.29,15,4384.35
+2024-08-31,Kettle,Home Appliances,211.01,20,4220.2
+2023-05-04,Blender,Home Appliances,570.65,7,3994.55
+2024-03-08,Jeans,Clothing,51.91,6,311.46
+2023-06-03,Laptop,Electronics,876.18,23,20152.14
+2025-08-20,T-Shirt,Clothing,69.4,23,1596.2
+2024-08-02,Fan,Home Appliances,79.86,8,638.88
+2024-06-25,Heater,Home Appliances,410.26,30,12307.8
+2024-02-10,Jeans,Clothing,142.97,21,3002.37
+2023-11-02,Dress,Clothing,31.78,6,190.68
+2024-09-21,Heater,Home Appliances,555.87,15,8338.05
+2023-09-12,Shoes,Clothing,179.44,9,1614.96
+2025-10-21,Fan,Home Appliances,285.14,20,5702.8
+2023-03-23,Hoodie,Clothing,156.87,1,156.87
+2023-07-07,Webcam,Electronics,1215.53,1,1215.53
+2024-07-05,Coffee Maker,Home Appliances,467.34,6,2804.04
+2025-08-21,Fan,Home Appliances,553.0,6,3318.0
+2025-06-11,Fan,Home Appliances,582.67,16,9322.72
+2024-12-13,Hoodie,Clothing,90.45,4,361.8
+2023-11-26,Pants,Clothing,178.01,10,1780.1
+2025-03-31,Coffee Maker,Home Appliances,294.7,11,3241.7
+2024-05-31,Jeans,Clothing,242.99,13,3158.87
+2025-11-19,Mouse,Electronics,977.76,2,1955.52
+2024-01-20,Air Fryer,Home Appliances,388.67,16,6218.72
+2025-06-24,Smartwatch,Electronics,607.41,5,3037.05
+2024-08-12,Shirt,Clothing,43.54,21,914.34
+2024-05-05,Toaster,Home Appliances,214.02,1,214.02
+2025-04-15,Smartwatch,Electronics,1985.29,30,59558.7
+2023-08-21,Jeans,Clothing,167.21,5,836.05
+2025-10-17,Vacuum Cleaner,Home Appliances,324.97,9,2924.73
+2025-04-30,Shirt,Clothing,72.28,18,1301.04
+2023-10-24,Jacket,Clothing,231.64,17,3937.88
+2023-10-07,Headphones,Electronics,1568.08,28,43906.24
+2025-04-29,Shorts,Clothing,77.79,1,77.79
+2024-08-02,Vacuum Cleaner,Home Appliances,508.99,19,9670.81
+2025-09-29,Keyboard,Electronics,1123.3,12,13479.6
+2024-11-11,Iron,Home Appliances,251.24,30,7537.2
+2024-10-21,Smartwatch,Electronics,1186.42,8,9491.36
+2025-04-21,Earbuds,Electronics,1514.94,23,34843.62
+2025-02-19,Dress,Clothing,131.4,2,262.8
+2023-09-16,Heater,Home Appliances,225.92,4,903.68
+2025-06-20,Mouse,Electronics,1829.84,1,1829.84
+2023-10-23,Dress,Clothing,32.58,26,847.08
+2024-06-26,Sweater,Clothing,177.79,21,3733.59
+2023-06-14,Shorts,Clothing,104.3,11,1147.3
+2025-09-26,Coffee Maker,Home Appliances,385.78,8,3086.24
+2024-08-11,Smartphone,Electronics,924.55,4,3698.2
+2023-07-25,Dress,Clothing,178.09,29,5164.61
+2023-03-01,Earbuds,Electronics,1612.67,10,16126.7
+2025-01-04,Pants,Clothing,49.21,17,836.57
+2025-04-23,Toaster,Home Appliances,135.19,3,405.57
+2025-02-22,Microwave,Home Appliances,318.69,19,6055.11
+2023-10-21,Keyboard,Electronics,1312.02,15,19680.3
+2024-06-06,Coffee Maker,Home Appliances,543.39,15,8150.85
+2024-08-12,Iron,Home Appliances,128.47,15,1927.05
+2024-12-08,Vacuum Cleaner,Home Appliances,397.81,14,5569.34
+2024-05-27,Shoes,Clothing,61.82,13,803.66
+2025-09-16,Smartwatch,Electronics,824.59,12,9895.08
+2024-08-28,Vacuum Cleaner,Home Appliances,52.29,27,1411.83
+2025-03-21,T-Shirt,Clothing,147.99,22,3255.78
+2023-04-11,Fan,Home Appliances,506.39,29,14685.31
+2024-08-09,Webcam,Electronics,1623.67,8,12989.36
+2024-01-25,Vacuum Cleaner,Home Appliances,419.55,24,10069.2
+2023-10-08,Blender,Home Appliances,545.91,21,11464.11
+2023-03-22,Shirt,Clothing,22.84,12,274.08
+2023-09-27,Headphones,Electronics,720.77,14,10090.78
+2023-12-26,Tablet,Electronics,1594.37,29,46236.73
+2025-01-19,Iron,Home Appliances,551.55,27,14891.85
+2023-12-03,Shirt,Clothing,242.34,10,2423.4
+2024-11-24,Keyboard,Electronics,1929.5,5,9647.5
+2024-04-07,Kettle,Home Appliances,581.67,26,15123.42
+2025-01-19,Monitor,Electronics,126.45,18,2276.1
+2023-09-11,Hoodie,Clothing,173.11,22,3808.42
+2024-06-20,Kettle,Home Appliances,500.55,12,6006.6
+2023-08-10,Microwave,Home Appliances,304.03,20,6080.6
+2024-11-02,Microwave,Home Appliances,402.69,21,8456.49
+2025-08-08,Vacuum Cleaner,Home Appliances,403.57,4,1614.28
+2023-10-14,Laptop,Electronics,678.29,16,10852.64
+2023-08-26,Smartwatch,Electronics,1785.79,5,8928.95
+2025-03-06,Hoodie,Clothing,172.56,24,4141.44
+2025-05-08,Toaster,Home Appliances,535.83,21,11252.43
+2023-07-22,Sweater,Clothing,110.91,9,998.19
+2023-03-09,Air Fryer,Home Appliances,161.67,15,2425.05
+2024-04-28,Jeans,Clothing,245.52,12,2946.24
+2025-01-04,Monitor,Electronics,624.17,4,2496.68
+2025-07-20,Smartwatch,Electronics,1319.24,20,26384.8
+2023-02-13,Earbuds,Electronics,562.78,5,2813.9
+2024-02-25,Mouse,Electronics,493.6,7,3455.2
+2024-04-22,Dress,Clothing,200.33,20,4006.6
+2023-01-06,Dress,Clothing,247.07,18,4447.26
+2024-05-28,Smartphone,Electronics,1356.01,1,1356.01
+2023-09-27,Earbuds,Electronics,1600.97,8,12807.76
+2024-10-25,Tablet,Electronics,604.2,5,3021.0
+2025-05-12,Blender,Home Appliances,457.57,16,7321.12
+2025-07-07,Shorts,Clothing,154.51,15,2317.65
+2025-10-28,Webcam,Electronics,182.39,26,4742.14
+2025-12-03,Shirt,Clothing,166.19,1,166.19
+2023-05-05,Pants,Clothing,115.17,4,460.68
+2025-10-01,Fan,Home Appliances,81.15,3,243.45
+2024-10-21,Toaster,Home Appliances,76.78,9,691.02
+2024-10-27,Sweater,Clothing,139.68,15,2095.2
+2025-11-01,Kettle,Home Appliances,95.54,23,2197.42
+2023-08-23,Iron,Home Appliances,443.67,7,3105.69
+2025-05-30,Jacket,Clothing,112.25,27,3030.75
+2025-07-17,Pants,Clothing,186.46,11,2051.06
+2025-05-24,Shoes,Clothing,102.96,5,514.8
+2025-08-29,Smartphone,Electronics,1680.37,3,5041.11
+2025-06-03,Earbuds,Electronics,1642.36,18,29562.48
+2023-05-03,Iron,Home Appliances,354.54,22,7799.88
+2023-09-08,Hoodie,Clothing,220.3,25,5507.5
+2025-05-16,Coffee Maker,Home Appliances,582.3,20,11646.0
+2024-10-01,Jeans,Clothing,150.81,7,1055.67
+2023-11-13,Fan,Home Appliances,165.58,4,662.32
+2024-12-18,Air Fryer,Home Appliances,104.34,9,939.06
+2024-04-08,Shorts,Clothing,244.02,27,6588.54
+2023-02-23,Vacuum Cleaner,Home Appliances,56.21,9,505.89
+2024-09-24,Hoodie,Clothing,16.43,28,460.04
+2023-10-21,Kettle,Home Appliances,78.97,24,1895.28
+2023-03-04,Mouse,Electronics,508.75,14,7122.5
+2025-07-18,Dress,Clothing,101.96,24,2447.04
+2024-10-26,Heater,Home Appliances,87.58,2,175.16
+2023-11-15,Webcam,Electronics,194.55,3,583.65
+2024-07-11,Pants,Clothing,129.13,15,1936.95
+2025-04-28,Jacket,Clothing,192.41,4,769.64
+2024-12-07,Jeans,Clothing,81.56,22,1794.32
+2025-09-23,Vacuum Cleaner,Home Appliances,65.43,13,850.59
+2023-04-23,Smartwatch,Electronics,672.7,7,4708.9
+2023-10-09,Shoes,Clothing,92.11,1,92.11
+2025-10-15,Kettle,Home Appliances,138.39,13,1799.07
+2025-12-26,Microwave,Home Appliances,320.15,27,8644.05
+2024-12-26,Monitor,Electronics,1737.35,2,3474.7
+2025-06-12,Keyboard,Electronics,1850.21,28,51805.88
+2024-10-03,Kettle,Home Appliances,361.1,23,8305.3
+2025-05-05,Jeans,Clothing,110.18,11,1211.98
+2023-12-18,Fan,Home Appliances,505.93,30,15177.9
+2025-01-11,Monitor,Electronics,1704.52,8,13636.16
+2025-06-11,Kettle,Home Appliances,333.42,13,4334.46
+2024-09-27,Air Fryer,Home Appliances,164.08,25,4102.0
+2023-12-11,Mouse,Electronics,1303.13,17,22153.21
+2025-11-10,Earbuds,Electronics,767.09,27,20711.43
+2023-10-30,Smartphone,Electronics,378.24,7,2647.68
+2023-12-22,Toaster,Home Appliances,465.72,21,9780.12
+2023-06-04,Keyboard,Electronics,981.51,19,18648.69
+2025-07-08,Heater,Home Appliances,400.08,20,8001.6
+2024-10-23,Air Fryer,Home Appliances,124.54,3,373.62
+2025-08-18,Shoes,Clothing,202.14,19
